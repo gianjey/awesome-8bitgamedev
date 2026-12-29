@@ -1,5 +1,26 @@
 # Awesome 8-bit Game Dev
 
+**English** | [Italiano](README.it.md)
+
+## About this repository
+
+This is a fork of [8bitworkshop/awesome-8bitgamedev](https://github.com/8bitworkshop/awesome-8bitgamedev), a curated list of resources for 8-bit retro game development. All 28 commits in the history are by Steven Hugg; the fork stops at the upstream commit of 2022-09-02 and adds nothing of its own apart from this section.
+
+The repository contains only text: `README.md` (the list), `CONTRIBUTING.md` and `LICENSE` (Creative Commons Attribution 4.0).
+
+The list has about 130 entries, each a link with a one-line description, grouped by platform and by tool type:
+
+- **Home consoles**: Fairchild Channel F, Bally Astrocade, Atari 2600, APF MP-1000, Intellivision, ColecoVision, Vectrex, Sega SG-1000, NES, Atari 7800, Sega Master System.
+- **Home computers**: Apple I and II, Commodore PET, VIC-20 and 64, TRS-80, Atari 8-bit, TI 99/4, Acorn, Sinclair, MSX, CPC.
+- **Arcade games**.
+- **Hardware**: the 6502 and Z80 CPUs, the TMS9918A video chip, the AY-3-8910 sound chip, FPGA/HDL.
+- **Development tools**: compilers, assemblers, emulators, IDEs, graphics tools, libraries.
+- **Open-source BIOSs**, **BASIC**, **Books**, **Community**, **Misc**.
+
+The platforms with the most material are the Atari 8-bit computers and the Commodore 64 (9 entries each) and the NES (8). A few platform headings (TRS-80, TI 99/4, VIC-20) are present but still empty.
+
+---
+
 A curated list of awesome resources for 8-bit retro game development.
 
 ## Table of Contents
