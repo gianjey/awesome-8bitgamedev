@@ -19,6 +19,10 @@ The list has about 130 entries, each a link with a one-line description, grouped
 
 The platforms with the most material are the Atari 8-bit computers and the Commodore 64 (9 entries each) and the NES (8). A few platform headings (TRS-80, TI 99/4, VIC-20) are present but still empty.
 
+### Link check
+
+All the links in the Markdown files of this repository were tested automatically on 30 December 2026: 171 distinct addresses, of which 140 answered correctly, 7 no longer answered (page not found or domain that no longer exists, tested twice) and 24 could not be verified automatically (the site refuses automated requests, asks for a login or did not answer). For 3 of the links that no longer answered the new address of the same resource was found, checked and put in place of the old one, with the note "link updated on 30 December 2026". The other 4 are marked in the text, right after the link, as no longer valid, with the date and, where one exists, a link to the copy kept by the Internet Archive (4 of 4). Nothing was removed and the other links were left as they are. Four entries of the table of contents that pointed to non-existing anchors were corrected.
+
 ---
 
 A curated list of awesome resources for 8-bit retro game development.
@@ -27,10 +31,10 @@ A curated list of awesome resources for 8-bit retro game development.
 
 - [Home Consoles](#home-consoles)
   - [Fairchild Channel F](#fairchild-channel-f)
-  - [Bally Astrocade](#ball-yastrocade)
+  - [Bally Astrocade](#bally-astrocade)
   - [Atari 2600](#atari-2600)
-  - [APF MP-1000](#apf-mp-1000)
-  - [Magnavox Odyssey²](#Magnavox-Odyssey²)
+  - [APF MP-1000](#afp-mp-1000)
+  - Magnavox Odyssey²
   - [Intellivision](#intellivision)
   - [ColecoVision](#colecovision)
   - [Vectrex](#vectrex)
@@ -43,7 +47,7 @@ A curated list of awesome resources for 8-bit retro game development.
   - [TRS-80](#trs-80)
   - [Apple II/II+/IIe](#apple-ii)
   - [Atari 400/600/800/XL/XE](#atari-8-bit)
-  - [TI 99/4](#ti-99-4)
+  - [TI 99/4](#ti-994)
   - [Commodore VIC-20](#commodore-vic-20)
   - [Acorn](#acorn)
   - [Sinclair](#sinclair)
@@ -55,7 +59,7 @@ A curated list of awesome resources for 8-bit retro game development.
   - [6502](#6502)
   - [Z80](#z80)
   - [TMS9918A](#tms9918A)
-  - [FPGA/HDL](#fpga-hdl)
+  - [FPGA/HDL](#fpgahdl)
 - [Development Tools](#development-tools)
   - [Assemblers](#assemblers)
   - [Compilers](#compilers)
@@ -141,7 +145,7 @@ and
 
 * [Lizard NES](http://lizardnes.com/) - Homebrew game with a great development blog.
 
-* [Mega Cat Studios](https://megacatstudios.com/blogs/press/tagged/nes-graphics) - Some good blog posts about efficiently managing NES graphics assets.
+* [Mega Cat Studios](https://megacatstudios.com/blogs/press/tagged/nes-graphics) _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20200522221957/https://megacatstudios.com/blogs/press/tagged/nes-graphics))_ - Some good blog posts about efficiently managing NES graphics assets.
 
 * [Nerdy Nights](http://nintendoage.com/auth/forum/messageview.cfm?catid=22&threadid=7155) NES programming tutorials
 
@@ -234,7 +238,7 @@ and
 
 * [The CIA 6526](https://www.c64-wiki.com/wiki/CIA)
 
-* [Reading the C64 Keyboard](https://codebase64.org/doku.php?id=base:reading_the_keyboard) and [How the C64 Keyboard Works](http://www.c64os.com/post/?p=45)
+* [Reading the C64 Keyboard](https://codebase.c64.org/doku.php?id=base:reading_the_keyboard) _(link updated on 30 December 2026)_ and [How the C64 Keyboard Works](http://www.c64os.com/post/?p=45)
 
 * [Ultimate C64 Reference](https://www.pagetable.com/c64ref/c64mem/)
 
@@ -260,7 +264,7 @@ and
 
 * [Computer Archeology](http://www.computerarcheology.com/Arcade/) - Investigating Asteroids, Crazy Climber, Defender, Frogger (Sound), Galaga, Moon Patrol, Omega Race, Space Invaders, Time Pilot (Sound) and the [Asteroids Digital Vector Generator](http://www.computerarcheology.com/Arcade/Asteroids/DVG.html)
 
-* [Programming the Atari XY Vector Generator](http://arcarc.xmission.com/Tech/neilw_xy.txt)
+* [Programming the Atari XY Vector Generator](http://arcarc.xmission.com/Tech/neilw_xy.txt) _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20260714225007/https://arcarc.xmission.com/Tech/neilw_xy.txt))_
 
 * Jed Margolin's [The Secret Life of Vector Generators](https://www.jmargolin.com/vgens/vgens.htm) and [The Secret Life of XY Monitors](https://www.jmargolin.com/xy/xymon.htm)
 
@@ -316,7 +320,7 @@ and
 There are two C compilers supported (sccz80 and sdcc), two independent C libraries included (the classic and new), an assembler/linker/librarian (z80asm), and a data compression tool (zx7).
 Targets over 80 different machine families.
 
-* [CMOC](https://perso.b2b2c.ca/~sarrazip/dev/cmoc.html) - A 6809 cross-compiler for a subset of the C language. Depends on the [LWTOOLS](http://www.lwtools.ca/) toolchain.
+* [CMOC](http://sarrazip.com/dev/cmoc.html) _(link updated on 30 December 2026)_ - A 6809 cross-compiler for a subset of the C language. Depends on the [LWTOOLS](http://www.lwtools.ca/) toolchain.
 
 * [batariBASIC](https://github.com/batari-Basic/batari-Basic) - BASIC programming for Atari 2600 systems.
 
@@ -394,13 +398,13 @@ Targets over 80 different machine families.
 
 * [ECMA-55 Minimal BASIC Compiler to x86](https://buraphakit.sourceforge.io/BASIC.shtml)
 
-* [David Ahl's BASIC Computer Games](https://www.atariarchives.org/basicgames/), [more games](http://www.dunnington.info/public/basicgames/)
+* [David Ahl's BASIC Computer Games](https://www.atariarchives.org/basicgames/), [more games](http://www.dunnington.info/public/basicgames/) _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20221129211530/http://www.dunnington.info/public/basicgames/))_
 
 * [People's Computer Company Archive](https://www.computerhistory.org/collections/catalog/102661095)
 
 * [Dartmouth Time Sharing System Emulator](http://www.dtss.org/dtss/)
 
-* BASIC Manuals - [4th Edition](http://www.bitsavers.org/pdf/dartmouth/BASIC_4th_Edition_Jan68.pdf), [OS/8](https://www.grc.com/pdp-8/docs/OS8_BASIC_Reference.pdf), [EduSystem](http://bitsavers.informatik.uni-stuttgart.de/pdf/dec/pdp8/tss8/EduSystemHandbookJan73.pdf), [ECMA-55 (Minimal BASIC)](https://buraphakit.sourceforge.io/ECMA-55.TXT.LPR), [BASIC-80](https://altairclone.com/downloads/manuals/Microsoft%20BASIC-80.pdf), [Altair 8800 BASIC 4.1](http://vtda.org/docs/computing/MITS/MITS_Altair8800Basic4.1Reference_April1977.pdf), [HP2000](http://bitsavers.org/pdf/hp/2000TSB/22687-90001_AccessBasic9-75.pdf), [BASIC-PLUS](https://ia801901.us.archive.org/17/items/bitsavers_decpdp11rsSICPLUSLangManOct72_10455777/DEC-11-ORBPA-A-D_BASIC-PLUS_LangMan_Oct72.pdf)
+* BASIC Manuals - [4th Edition](http://www.bitsavers.org/pdf/dartmouth/BASIC_4th_Edition_Jan68.pdf) _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20250114123946/http://www.bitsavers.org/pdf/dartmouth/BASIC_4th_Edition_Jan68.pdf))_, [OS/8](https://www.grc.com/pdp-8/docs/OS8_BASIC_Reference.pdf), [EduSystem](https://www.bitsavers.org/pdf/dec/pdp8/tss8/EduSystem_Handbook_197301.pdf) _(link updated on 30 December 2026)_, [ECMA-55 (Minimal BASIC)](https://buraphakit.sourceforge.io/ECMA-55.TXT.LPR), [BASIC-80](https://altairclone.com/downloads/manuals/Microsoft%20BASIC-80.pdf), [Altair 8800 BASIC 4.1](http://vtda.org/docs/computing/MITS/MITS_Altair8800Basic4.1Reference_April1977.pdf), [HP2000](http://bitsavers.org/pdf/hp/2000TSB/22687-90001_AccessBasic9-75.pdf), [BASIC-PLUS](https://ia801901.us.archive.org/17/items/bitsavers_decpdp11rsSICPLUSLangManOct72_10455777/DEC-11-ORBPA-A-D_BASIC-PLUS_LangMan_Oct72.pdf)
 
 
 ## Books

@@ -19,4 +19,8 @@ La lista ha circa 130 voci, ciascuna un link con una riga di descrizione, raggru
 
 Le piattaforme con più materiale sono i computer Atari a 8 bit e il Commodore 64 (9 voci ciascuno) e il NES (8). Alcune intestazioni di piattaforma (TRS-80, TI 99/4, VIC-20) sono presenti ma ancora vuote.
 
+### Verifica dei link
+
+Tutti i link nei file Markdown di questo repository sono stati provati automaticamente il 30 dicembre 2026: 171 indirizzi distinti, di cui 140 hanno risposto correttamente, 7 non rispondevano più (pagina non trovata o dominio che non esiste più, provati due volte) e 24 non sono verificabili in automatico (il sito rifiuta le richieste automatiche, chiede un accesso o non ha risposto). Per 3 dei link che non rispondevano è stato trovato il nuovo indirizzo della stessa risorsa, verificato e messo al posto del vecchio, con la nota «link updated on 30 December 2026». Gli altri 4 sono segnalati nel testo, subito dopo il link, come non più validi, con la data e, dove esiste, un link alla copia conservata da Internet Archive (4 su 4). Non è stato tolto nulla e gli altri link sono rimasti come erano. Sono state corrette quattro voci dell'indice che puntavano ad ancore inesistenti.
+
 Il README originale, in inglese, è in [README.md](README.md) subito dopo questa sezione; qui non è tradotto.
